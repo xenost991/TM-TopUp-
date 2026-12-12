@@ -24,7 +24,7 @@ try {
   }
 } catch(e){}
 
-const GOOGLE_CLIENT_ID = "";
+const GOOGLE_CLIENT_ID = "889386683559-56ldoj7ef8313u7shdq56pb59ogn8obv.apps.googleusercontent.com";
 const URL_HARGA = "";
 let WA_ADMIN = "6283121270469";
 const GAMBAR_QRIS = "";
